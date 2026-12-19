@@ -3,6 +3,8 @@ import os
 import subprocess
 import sys
 
+import utils.transport
+import utils.session
 # from https://gist.github.com/LukasKnuth/1839424
 """
 This is a git commit-hook which can be used to check if huge files
